@@ -1,0 +1,1 @@
+After a few hours of worked, I finally play test my drafted map called Polygon Spectrum and with the help of some friends of mine, I was able to get back some interesting feedback. 
